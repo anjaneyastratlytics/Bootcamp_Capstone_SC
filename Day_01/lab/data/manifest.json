@@ -1,0 +1,27 @@
+{
+  "release": "day-01",
+  "source_dataset": "v1/clean",
+  "period": "weeks 1-52: 2023-12-04 to 2024-12-01",
+  "files": {
+    "nodes.csv": {
+      "rows": 10,
+      "sha256": "d0552866d8c04abe5b467a74b788ba1a71e3c4fbda1f3157e79519501d5ff2f1"
+    },
+    "lanes.csv": {
+      "rows": 11,
+      "sha256": "bcd3ad37f5782e3604acc99cda93842bc7fb5eb2757c2871a77156c9d42d9efe"
+    },
+    "sku_dc_sourcing.csv": {
+      "rows": 221,
+      "sha256": "533b5b650af5004e59fc71ab7b8b69a0f955c77e2647e7913f621baf10488c7e"
+    },
+    "year1_lane_flow.csv": {
+      "rows": 11,
+      "sha256": "ba871a6a5d6a4e62a6be2686f04dae06e84e8e31a825047fd9fcc2f2a59118e8"
+    },
+    "year1_dc_demand.csv": {
+      "rows": 7,
+      "sha256": "6bf2250d385697c394ee8f9caa301e6aade07288f6fb11efe70f6facc8ab9432"
+    }
+  }
+}

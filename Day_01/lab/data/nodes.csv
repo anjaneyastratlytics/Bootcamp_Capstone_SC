@@ -1,0 +1,11 @@
+node_code,node_name,node_type,country,region
+QMP,Quimper Plant,PLANT,France,EMEA
+SLP,San Luis Potosi Plant,PLANT,Mexico,North America
+CKV,Clarksville Plant,PLANT,USA,North America
+PDC,Antwerp Central DC,DC,Belgium,EMEA
+SDC,Dallas South DC,DC,USA,North America
+EDC,Columbus East DC,DC,USA,North America
+AUS,Melbourne Australia DC,DC,Australia,APAC
+JHB,Johannesburg DC,DC,South Africa,Africa
+PUN,Pune DC,DC,India,APAC
+SHA,Shanghai DC,DC,China,APAC

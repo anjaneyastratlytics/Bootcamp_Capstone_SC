@@ -1,0 +1,12 @@
+lane_id,from_node,to_node,lane_role,transport_mode,lt_mean_days,lt_sd_days,source_priority
+QMP-PDC,QMP,PDC,primary,road,5,1.5,1
+PDC-AUS,PDC,AUS,primary,sea,38,7.0,1
+PDC-JHB,PDC,JHB,primary,sea,26,6.0,1
+PDC-PUN,PDC,PUN,primary,sea,30,8.0,1
+PDC-SHA,PDC,SHA,primary,sea,34,6.0,1
+CKV-SDC,CKV,SDC,primary,road,4,1.2,1
+CKV-EDC,CKV,EDC,primary,road,3,1.0,1
+SLP-SDC,SLP,SDC,primary,road,6,2.0,1
+SLP-EDC,SLP,EDC,primary,road,8,2.5,1
+SDC-EDC,SDC,EDC,lateral,road,3,1.0,2
+EDC-SDC,EDC,SDC,lateral,road,3,1.0,2
