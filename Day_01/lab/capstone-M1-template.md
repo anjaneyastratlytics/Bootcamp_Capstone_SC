@@ -1,6 +1,6 @@
 # Capstone milestone M1: Network fact base and structural hypothesis register
 
-**Analyst:** ____________  **Date:** ____________  **Data:** Day 1 release (Norvane Filtration Group, fictional; Year 1)
+**Analyst:** _Anjaneya_  **Date:** _13/12/2026_  **Data:** Day 1 release (Norvane Filtration Group, fictional; Year 1)
 
 ## 1. Network fact base
 
