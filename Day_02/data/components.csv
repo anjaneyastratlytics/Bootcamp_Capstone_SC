@@ -1,0 +1,18 @@
+component,description,uom,make_buy,lead_time_weeks,unit_cost_usd,moq,pack_qty
+CRT-HYD,HYD cartridge subassembly,EA,make,1,,,
+MED-HYD,HYD filter media,M2,buy,3,6.4,500.0,50.0
+COR-HYD,HYD perforated core,EA,buy,2,2.1,400.0,100.0
+GSK-HYD,HYD gasket,EA,buy,1,0.35,1000.0,250.0
+CRT-AIR,AIR cartridge subassembly,EA,make,1,,,
+MED-AIR,AIR filter media,M2,buy,3,3.1,500.0,50.0
+COR-AIR,AIR perforated core,EA,buy,2,1.6,400.0,100.0
+GSK-AIR,AIR gasket,EA,buy,1,0.22,1000.0,250.0
+CRT-FUE,FUE cartridge subassembly,EA,make,1,,,
+MED-FUE,FUE filter media,M2,buy,3,7.9,500.0,50.0
+COR-FUE,FUE perforated core,EA,buy,2,1.2,400.0,100.0
+GSK-FUE,FUE gasket,EA,buy,1,0.28,1000.0,250.0
+CRT-PRO,PRO cartridge subassembly,EA,make,1,,,
+MED-PRO,PRO filter media,M2,buy,3,5.2,500.0,50.0
+COR-PRO,PRO perforated core,EA,buy,2,1.9,400.0,100.0
+GSK-PRO,PRO gasket,EA,buy,1,0.31,1000.0,250.0
+CAP-STD,standard end cap (all families),EA,buy,2,0.18,2000.0,500.0

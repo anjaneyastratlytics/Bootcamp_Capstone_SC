@@ -1,0 +1,55 @@
+{
+  "release": "day-02",
+  "source_dataset": "v1/clean + v1/extended",
+  "period": "weeks 1-52",
+  "files": {
+    "nodes.csv": {
+      "rows": 10,
+      "sha256": "d0552866d8c04abe5b467a74b788ba1a71e3c4fbda1f3157e79519501d5ff2f1"
+    },
+    "lanes.csv": {
+      "rows": 11,
+      "sha256": "dad9bf2c41d3ff916a7d0d318341b3c614d1be4d6d657ad62c3d71ccb40d366e"
+    },
+    "sku_master.csv": {
+      "rows": 40,
+      "sha256": "1dee18b47bbb3afde83ce46bb1362df75583d29363ad8b4a9444c7558dea267e"
+    },
+    "year1_customer_demand_weekly.csv": {
+      "rows": 8229,
+      "sha256": "a50debc7402119c4d92f8677653fd336eca662938fc77607ce556105529f94bb"
+    },
+    "year1_shipments.csv": {
+      "rows": 5628,
+      "sha256": "43bef9ec329fc8b73d75ce5080121857ea470d8e5b86fb1068fc80cac032ba8a"
+    },
+    "year1_plant_production_weekly.csv": {
+      "rows": 2783,
+      "sha256": "b735dd95af6672669b5eb568ca780efc0e215d44e7024fb48279755d25169272"
+    },
+    "year1_plant_capacity_weekly.csv": {
+      "rows": 156,
+      "sha256": "d15b31cecccc9fe8f979195a60259f581f2d19d8ad079988eaa4ff54de9158ad"
+    },
+    "components.csv": {
+      "rows": 17,
+      "sha256": "618bbc03ebaa8a56c6a008cbd3eb070bc1c35fac0da2352afdf5cee8bd0300d6"
+    },
+    "bom_lines.csv": {
+      "rows": 92,
+      "sha256": "78f10cc9573bd632031eba5b92d4994942e6c67b7f35897d7693bd53138023cf"
+    },
+    "qmp_production_plan_weeks41_48.csv": {
+      "rows": 214,
+      "sha256": "c855dcff9264db2ff1b1e8454ae4c97b31fe85c0827ba8a419699259b781d59b"
+    },
+    "qmp_component_on_hand_end_week40.csv": {
+      "rows": 13,
+      "sha256": "68ad4061cba3837f04ecc615d6d6fce270193d8531fecb5d835bd1f9b483f2ad"
+    },
+    "qmp_scheduled_receipts.csv": {
+      "rows": 7,
+      "sha256": "46ec49683115aeb561450b0edd9f469d774e4563be91de0a0c1834b3157d91f4"
+    }
+  }
+}
