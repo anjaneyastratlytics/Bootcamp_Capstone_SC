@@ -1,0 +1,41 @@
+sku,description,family,uom,unit_cost_usd,pack_size,moq_units
+NV-HYD-101,Hydraulic filter element type 101,HYD,EA,56.3,6,30
+NV-HYD-102,Hydraulic filter element type 102,HYD,EA,30.99,6,30
+NV-HYD-103,Hydraulic filter element type 103,HYD,EA,37.21,6,30
+NV-HYD-104,Hydraulic filter element type 104,HYD,EA,26.21,6,30
+NV-HYD-105,Hydraulic filter element type 105,HYD,EA,32.77,6,30
+NV-HYD-106,Hydraulic filter element type 106,HYD,EA,19.98,6,30
+NV-HYD-107,Hydraulic filter element type 107,HYD,EA,52.9,6,30
+NV-HYD-108,Hydraulic filter element type 108,HYD,EA,35.61,6,30
+NV-HYD-109,Hydraulic filter element type 109,HYD,EA,31.28,6,30
+NV-HYD-110,Hydraulic filter element type 110,HYD,EA,40.89,6,30
+NV-HYD-111,Hydraulic filter element type 111,HYD,EA,35.4,6,30
+NV-HYD-112,Hydraulic filter element type 112,HYD,EA,58.91,6,30
+NV-AIR-101,Air intake filter type 101,AIR,EA,55.48,4,20
+NV-AIR-102,Air intake filter type 102,AIR,EA,37.43,4,20
+NV-AIR-103,Air intake filter type 103,AIR,EA,60.14,4,20
+NV-AIR-104,Air intake filter type 104,AIR,EA,73.65,4,20
+NV-AIR-105,Air intake filter type 105,AIR,EA,69.33,4,20
+NV-AIR-106,Air intake filter type 106,AIR,EA,42.04,4,20
+NV-AIR-107,Air intake filter type 107,AIR,EA,62.63,4,20
+NV-AIR-108,Air intake filter type 108,AIR,EA,71.26,4,20
+NV-AIR-109,Air intake filter type 109,AIR,EA,88.53,4,20
+NV-AIR-110,Air intake filter type 110,AIR,EA,37.63,4,20
+NV-FUE-101,Fuel-water separator type 101,FUE,EA,14.11,12,60
+NV-FUE-102,Fuel-water separator type 102,FUE,EA,18.22,12,60
+NV-FUE-103,Fuel-water separator type 103,FUE,EA,39.81,12,60
+NV-FUE-104,Fuel-water separator type 104,FUE,EA,31.44,12,60
+NV-FUE-105,Fuel-water separator type 105,FUE,EA,32.87,12,60
+NV-FUE-106,Fuel-water separator type 106,FUE,EA,37.54,12,60
+NV-FUE-107,Fuel-water separator type 107,FUE,EA,14.03,12,60
+NV-FUE-108,Fuel-water separator type 108,FUE,EA,39.46,12,60
+NV-PRO-101,Process liquid cartridge type 101,PRO,EA,104.66,6,30
+NV-PRO-102,Process liquid cartridge type 102,PRO,EA,71.55,6,30
+NV-PRO-103,Process liquid cartridge type 103,PRO,EA,36.06,6,30
+NV-PRO-104,Process liquid cartridge type 104,PRO,EA,109.88,6,30
+NV-PRO-105,Process liquid cartridge type 105,PRO,EA,110.98,6,30
+NV-PRO-106,Process liquid cartridge type 106,PRO,EA,104.12,6,30
+NV-PRO-107,Process liquid cartridge type 107,PRO,EA,64.77,6,30
+NV-PRO-108,Process liquid cartridge type 108,PRO,EA,46.0,6,30
+NV-PRO-109,Process liquid cartridge type 109,PRO,EA,117.76,6,30
+NV-PRO-110,Process liquid cartridge type 110,PRO,EA,45.19,6,30
