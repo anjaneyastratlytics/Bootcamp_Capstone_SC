@@ -1,0 +1,31 @@
+{
+  "release": "day-03",
+  "source_dataset": "v1/clean + v1/extended",
+  "period": "weeks 1-52",
+  "files": {
+    "sku_master.csv": {
+      "rows": 40,
+      "sha256": "35cc37e18d28663afbd0555d4b416d0a17fee72ede2a160e256fb5791bba6e88"
+    },
+    "review_snapshot_EDC_NV-AIR-101.csv": {
+      "rows": 52,
+      "sha256": "6d1ef4240a5d08213203329b9c250c43af05f96bec0cd6d613e210f3099114cf"
+    },
+    "suppliers.csv": {
+      "rows": 4,
+      "sha256": "2e8d87600aff2946075e8b9b1c69dc0072e63d507ebbdf414d9dd31791ec3838"
+    },
+    "components.csv": {
+      "rows": 17,
+      "sha256": "618bbc03ebaa8a56c6a008cbd3eb070bc1c35fac0da2352afdf5cee8bd0300d6"
+    },
+    "year1_po_lines.csv": {
+      "rows": 702,
+      "sha256": "7bf5ddec10b3f2a8006518942b3a5e293cca76884ad57f32c1a8af4ae0055a06"
+    },
+    "year1_goods_receipts.csv": {
+      "rows": 763,
+      "sha256": "adc3d56b271b56cb8579e9111da3f976b50a16c5a9b9260efc2f8f0138012d70"
+    }
+  }
+}
